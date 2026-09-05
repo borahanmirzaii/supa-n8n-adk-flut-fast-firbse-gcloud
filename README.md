@@ -546,6 +546,31 @@ just perf:profile  # Profile performance (requires Xcode)
 4. Run tests and linting
 5. Create a pull request
 
+## 💬 Community & Support
+
+### GitHub Discussions
+
+- **💬 General Discussion**: General questions and discussions
+- **❓ Q&A**: Questions about using this template
+- **💡 Ideas**: Feature ideas and suggestions
+- **🎨 Show & Tell**: Showcase projects built with this template
+- **🐛 Troubleshooting**: Help with setup and debugging
+- **📚 Documentation**: Documentation improvements
+- **🔧 Architecture & Design**: Technical discussions
+- **🚀 Deployment**: Deployment strategies
+
+[Start a Discussion →](https://github.com/borahanmirzaii/supa-n8n-adk-flut-fast-firbse-gcloud/discussions)
+
+### GitHub Projects
+
+We provide project templates for:
+- **Template Development**: Track template improvements
+- **User Projects**: Track your own project development
+
+[View Projects →](https://github.com/borahanmirzaii/supa-n8n-adk-flut-fast-firbse-gcloud/projects)
+
+📖 **Learn more**: See [GitHub Features Guide](./docs/github-features.md) for detailed usage instructions.
+
 ## 📝 License
 
 MIT License - see LICENSE file for details

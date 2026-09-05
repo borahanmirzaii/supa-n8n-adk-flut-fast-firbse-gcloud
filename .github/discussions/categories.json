@@ -1,0 +1,51 @@
+[
+  {
+    "emoji": "💬",
+    "name": "General Discussion",
+    "description": "General questions and discussions about the project",
+    "color": "D4C5F9"
+  },
+  {
+    "emoji": "❓",
+    "name": "Q&A",
+    "description": "Questions and answers about using this template",
+    "color": "0E8A16"
+  },
+  {
+    "emoji": "💡",
+    "name": "Ideas",
+    "description": "Feature ideas and suggestions for improvements",
+    "color": "1D76DB"
+  },
+  {
+    "emoji": "🎨",
+    "name": "Show & Tell",
+    "description": "Showcase projects built with this template",
+    "color": "B60205"
+  },
+  {
+    "emoji": "🐛",
+    "name": "Troubleshooting",
+    "description": "Help with setup, configuration, or debugging issues",
+    "color": "D93F0B"
+  },
+  {
+    "emoji": "📚",
+    "name": "Documentation",
+    "description": "Discussions about improving documentation",
+    "color": "0052CC"
+  },
+  {
+    "emoji": "🔧",
+    "name": "Architecture & Design",
+    "description": "Technical discussions about architecture and design decisions",
+    "color": "5319E7"
+  },
+  {
+    "emoji": "🚀",
+    "name": "Deployment",
+    "description": "Discussions about deployment strategies and best practices",
+    "color": "0E8A16"
+  }
+]
+

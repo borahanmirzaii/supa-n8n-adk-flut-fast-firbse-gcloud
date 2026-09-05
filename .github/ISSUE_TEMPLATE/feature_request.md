@@ -1,23 +1,33 @@
 ---
 name: Feature Request
-about: Suggest an idea for this project
+about: Suggest an idea for this template
 title: '[FEATURE] '
-labels: enhancement
+labels: ['enhancement', 'needs-triage']
 assignees: ''
+projects: ['Template Development']
 ---
 
-## Description
-<!-- A clear and concise description of what you want to happen -->
+## 💡 Feature Description
 
-## Motivation
-<!-- Why is this feature needed? What problem does it solve? -->
+A clear and concise description of the feature you'd like to see.
 
-## Proposed Solution
-<!-- Describe how you envision this feature working -->
+## 🎯 Problem Statement
 
-## Alternatives Considered
-<!-- Describe any alternative solutions or features you've considered -->
+What problem does this feature solve? What use case does it address?
 
-## Additional Context
-<!-- Add any other context, mockups, or examples about the feature request -->
+## 💭 Proposed Solution
 
+Describe how you envision this feature working.
+
+## 🔄 Alternatives Considered
+
+Describe any alternative solutions or features you've considered.
+
+## 📋 Additional Context
+
+Add any other context, mockups, or examples about the feature request here.
+
+## 🔗 Related
+
+- Related issues: #
+- Related discussions: #
